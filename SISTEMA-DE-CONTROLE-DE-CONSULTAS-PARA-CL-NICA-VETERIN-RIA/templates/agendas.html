@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Agendar Consulta • VetControl</title>
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+
+<section class="form-section">
+    <h2>Agendar Consulta</h2>
+
+    <form class="form">
+
+        <label for="pet">Selecione o Pet</label>
+        <select id="pet" required>
+            <option value="">Escolha um pet</option>
+            <option value="1">Rex — João Silva</option>
+            <option value="2">Luna — Maria Oliveira</option>
+        </select>
+
+        <label for="vet">Veterinário</label>
+        <select id="vet" required>
+            <option value="">Escolha um veterinário</option>
+            <option value="1">Dra. Ana — Clínica Geral</option>
+            <option value="2">Dr. Paulo — Cirurgia</option>
+        </select>
+
+        <label for="data">Data da consulta</label>
+        <input type="date" id="data" required>
+
+        <label for="hora">Horário</label>
+        <input type="time" id="hora" required>
+
+        <label for="servico">Tipo de serviço</label>
+        <select id="servico" required>
+            <option value="">Escolha o serviço</option>
+            <option>Consulta</option>
+            <option>Retorno</option>
+            <option>Vacinação</option>
+            <option>Exames</option>
+        </select>
+
+        <button class="btn-primary"><a href="dashboard.html">Agendar</a></button>
+        <button class="btn-primary"><a href="../templates/edição_consultas.html">Editar</a></button>
+
+    </form>
+</section>
+
+</body>
+</html>
+

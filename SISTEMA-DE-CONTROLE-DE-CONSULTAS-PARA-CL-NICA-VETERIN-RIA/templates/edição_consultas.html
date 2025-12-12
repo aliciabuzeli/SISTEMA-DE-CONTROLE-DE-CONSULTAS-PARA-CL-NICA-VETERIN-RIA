@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Editar Consulta • VetControl</title>
+    <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+
+<section class="form-section">
+    <h2>Editar Consulta</h2>
+
+    <form class="form">
+
+        <label>Pet</label>
+        <input type="text" value="Rex — João Silva" disabled>
+
+        <label>Veterinário</label>
+        <select required>
+            <option>Dra. Ana — Clínica Geral</option>
+            <option>Dr. Paulo — Cirurgia</option>
+        </select>
+
+        <label>Data</label>
+        <input type="date" value="2025-01-20" required>
+
+        <label>Horário</label>
+        <input type="time" value="14:00" required>
+
+        <label>Tipo de serviço</label>
+        <select required>
+            <option>Consulta</option>
+            <option selected>Retorno</option>
+            <option>Vacinação</option>
+        </select>
+
+        <button class="btn-primary"><a href="../templates/dashboard.html">Salvar alterações</a></button>
+        
+
+    </form>
+</section>
+
+</body>
+</html>
